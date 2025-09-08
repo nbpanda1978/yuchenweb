@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkgatsby_starter_default=self.webpackChunkgatsby_starter_default||[]).push([[293],{9639:function(e,t,a){a.r(t);var u=a(6540),l=a(3980);t.default=()=>u.createElement(l.default,null)}}]);
+//# sourceMappingURL=component---src-pages-index-js-480192d0f1940793a5f0.js.map
